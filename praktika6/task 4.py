@@ -13,7 +13,7 @@ if not (1 <= elephant_x1 <= 8 and 1 <= elephant_y1 <= 8 and
     print('ошибка ввода, введите цифры от 1 до 8')
     exit()
 
-if abs(elephant_x1 - chessboard_y2) == abs(chessboard_x2 - chessboard_y2):
+if abs(elephant_x1 - chessboard_y2) == abs(elephant_y1 - chessboard_y2):
     print('YES')
 else:
     print('NO')
