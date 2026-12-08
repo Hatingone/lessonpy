@@ -65,6 +65,6 @@ match order_status:
 
     case _:
         print(f"""
-        ❌ Ошибка: Неизвестный статус "{status}"
+        ❌ Ошибка: Неизвестный статус "{order_status}"
         Доступные статусы: pending, processing, shipped, delivered, cancelled
         """)
