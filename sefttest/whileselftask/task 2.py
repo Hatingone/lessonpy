@@ -4,7 +4,7 @@ while True:
     word_for_sequence = input('Введите слово для последовательности: ')
 
     if word_for_sequence in ('стоп', 'достаточно', 'хватит'):
-        print(f'Количество слов в последовательности {len(sequence_words)}')
+        print(f'Количество слов в последовательности = {len(sequence_words)}')
         break
     else:
         sequence_words.append(word_for_sequence)
