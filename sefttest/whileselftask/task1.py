@@ -4,9 +4,11 @@ import random
 
 wished_num = random.randint(1, 100)
 atttempt = 1
-ans_num = int(input('Введите число: '))
+
 
 while True:
+    ans_num = int(input('Введите число любое число и попробуйте угадать: '))
+
     if wished_num == ans_num:
         atttempt += 1
         print(f'Ты угадал число! Твоё количество попыток = {atttempt}')
@@ -19,5 +21,4 @@ while True:
 
     elif ans_num < wished_num:
         atttempt += 1
-
         print('Загаданное число больше')
