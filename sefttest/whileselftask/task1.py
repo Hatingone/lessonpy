@@ -3,24 +3,24 @@ NUM_FLAG = False
 import random
 
 wished_num = random.randint(1, 100)
-atttempt = 1
+attempt = 1
 
 
 while True:
     ans_num = int(input('Введите число любое число и попробуйте угадать: '))
 
     if wished_num == ans_num:
-        atttempt += 1
-        print(f'Ты угадал число! Твоё количество попыток = {atttempt}')
+        attempt += 1
+        print(f'Ты угадал число! Твоё количество попыток = {attempt}')
         num_flag = True
         break
 
     elif ans_num > wished_num:
-        atttempt += 1
+        attempt += 1
         print('Загаданное число меньше')
 
     elif ans_num < wished_num:
-        atttempt += 1
+        attempt += 1
         print('Загаданное число больше')
 
 '''я выяснил почему у меня до этого постоянно 
