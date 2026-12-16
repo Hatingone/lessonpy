@@ -10,8 +10,12 @@ count_nums = 0
  чтобы удобнее было перебирать цифры в числе'''
 
 while True:
-    num = int(input('Введите число: '))
+    num = int(input('Введите число (чтобы остановить программу введите 0): '))
     num_str = str(num)
+
+    if num == 0:
+        print('Вы остановили программу')
+        break
 
     for i in str(num_str):
         if i == '3':
