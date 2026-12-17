@@ -17,6 +17,6 @@ while True:
         print('Продолжаем')
         continue
 
-    elif user_answer == 'нет':
+    elif user_answer == 'нет' or user_answer == 'no':
         print('Возвращайся, если возникнут вопросы!')
         break
